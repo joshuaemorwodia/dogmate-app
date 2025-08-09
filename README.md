@@ -24,3 +24,51 @@ Database: MongoDB
 Payments: Escrow API integration (e.g., Paystack, Flutterwave)
 
 Version Control: Git & GitHub
+📂 Project Structure (Mobile)
+Dogmate/
+│── app/
+│   ├── index.tsx          # Home screen  
+│   ├── signin.tsx         # Sign in screen  
+│   ├── join.tsx           # Sign up screen  
+│   ├── (home)/            # Tab navigation screens  
+│── assets/                # Images and icons  
+│── styles/                # Styling files  
+│── constants/             # Colors, fonts, and constants  
+│── app.json               # Expo config  
+│── package.json           # Dependencies and scripts  
+Getting Started
+Prerequisites
+Node.js installed
+
+Expo CLI installed (npm install -g expo-cli)
+
+Installation
+bash
+Copy
+Edit
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/dogmate.git  
+
+# Navigate to project folder
+cd dogmate  
+
+# Install dependencies
+npm install  
+
+# Start development server
+npx expo start  
+Run on Device
+Press a to run on Android emulator.
+
+Press i to run on iOS simulator (Mac only).
+
+Or scan the QR code using the Expo Go app.
+
+📌 Roadmap
+ Implement backend API.
+
+ Add user profile and settings.
+
+ Enable payment integration.
+
+ Add dog listing form for sellers.
